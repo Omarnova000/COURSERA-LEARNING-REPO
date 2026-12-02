@@ -1,2 +1,8 @@
+
+git status
+
+git add README.md
+
+git commit -m "Updated README"
 # COURSERA-LEARNING-REPO
-This will be just a trial repo for practicing
+Learning Git with Google Skills
